@@ -1,0 +1,63 @@
+:root {
+  /* Поверхности и текст */
+  --color-bg: #f3f5f9;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f7f8fb;
+  --color-border: #e3e7ef;
+  --color-border-strong: #c9d0dd;
+  --color-text: #182033;
+  --color-text-secondary: #4c5870;
+  --color-text-muted: #6f7b93;
+
+  /* Акцент */
+  --color-accent: #2f5bea;
+  --color-accent-strong: #2148c2;
+  --color-accent-soft: #eaf0ff;
+  --color-accent-border: #c3d2ff;
+
+  /* Семантические цвета */
+  --color-success: #157a3c;
+  --color-success-soft: #e8f6ed;
+  --color-success-border: #b5e0c3;
+
+  --color-warning: #a4510a;
+  --color-warning-strong: #7c3d08;
+  --color-warning-soft: #fff4e0;
+  --color-warning-border: #f2cf93;
+
+  --color-neutral-soft: #eef1f6;
+  --color-neutral-border: #d5dbe6;
+
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-danger-border: #f1bdb6;
+
+  /* Типографика */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+
+  /* Скругления и тени */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(24, 32, 51, 0.05), 0 10px 24px -18px rgba(24, 32, 51, 0.25);
+  --shadow-popover: 0 16px 44px -12px rgba(24, 32, 51, 0.35);
+
+  /* Отступы */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --container-width: 1180px;
+}
